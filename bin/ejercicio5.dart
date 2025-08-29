@@ -55,3 +55,4 @@ void main() {
   print("📱 Teléfono: $phone");
   print("\n🌷 Gracias por registrarte, ahora ya formas parte de nuestra comunidad ✨");
 }
+

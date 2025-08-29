@@ -60,3 +60,4 @@ void main() {
   print("⏳ Si mantienes este consumo, tu plan te durará aproximadamente "
       "${diasDisponibles.toStringAsFixed(0)} días. 🗓️");
 }
+
